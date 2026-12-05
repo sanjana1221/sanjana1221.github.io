@@ -1,0 +1,388 @@
+{
+  "meta": {
+    "sample": true
+  },
+  "heuristics": [
+    {
+      "id": 1,
+      "name": "Visibility of system status"
+    },
+    {
+      "id": 2,
+      "name": "Match between system and the real world"
+    },
+    {
+      "id": 3,
+      "name": "User control and freedom"
+    },
+    {
+      "id": 4,
+      "name": "Consistency and standards"
+    },
+    {
+      "id": 5,
+      "name": "Error prevention"
+    },
+    {
+      "id": 6,
+      "name": "Recognition rather than recall"
+    },
+    {
+      "id": 7,
+      "name": "Flexibility and efficiency of use"
+    },
+    {
+      "id": 8,
+      "name": "Aesthetic and minimalist design"
+    },
+    {
+      "id": 9,
+      "name": "Help users recognize and recover from errors"
+    },
+    {
+      "id": 10,
+      "name": "Help and documentation"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Airbnb",
+      "type": "Travel app",
+      "logo": "img/logos/airbnb.png",
+      "screenshot": "img/airbnb.jpg",
+      "screenshotAlt": "Airbnb app home screen with a search bar, category chips and listing cards",
+      "screenshotCaption": "Screen via Mobbin",
+      "ratings": [
+        {
+          "score": 5,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 5,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Resy",
+      "type": "Booking app",
+      "logo": "img/logos/resy.png",
+      "logoFill": true,
+      "screenshot": "img/resy.jpg",
+      "screenshotAlt": "Resy app map view of Manhattan covered in restaurant pins with no names, and one restaurant card below",
+      "screenshotCaption": "Screen via Mobbin",
+      "flows": "flows.json",
+      "ratings": [
+        {
+          "score": 4,
+          "note": "Notify and card processing both confirm what happened."
+        },
+        {
+          "score": 3,
+          "note": "'Custom celebration' gives no hint of what the restaurant can do."
+        },
+        {
+          "score": 2,
+          "note": "Reserve Now looks active but is blocked until consent and a card are added."
+        },
+        {
+          "score": 3,
+          "note": "Consent uses radio buttons where checkboxes are the standard."
+        },
+        {
+          "score": 2,
+          "note": "Allergies are asked last; no password check at sign-up."
+        },
+        {
+          "score": 2,
+          "note": "Map pins have no names, so users guess and tap."
+        },
+        {
+          "score": 3,
+          "note": "Card scanning is quick, but location is hidden inside search."
+        },
+        {
+          "score": 3,
+          "note": "Location-based categories show before a location is set."
+        },
+        {
+          "score": 3,
+          "note": "Wrong code offers Resend and Help; empty filters offer nothing."
+        },
+        {
+          "score": 2,
+          "note": "Notes field has no placeholder; allergy terms not shown in the flow."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Target",
+      "type": "Retail website",
+      "ratings": [
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 5,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Etsy",
+      "type": "Marketplace app",
+      "ratings": [
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 2,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 2,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Nike",
+      "type": "Brand website",
+      "ratings": [
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 2,
+          "note": ""
+        },
+        {
+          "score": 2,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "IKEA",
+      "type": "Brand website",
+      "ratings": [
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 2,
+          "note": ""
+        },
+        {
+          "score": 2,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 2,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "DoorDash",
+      "type": "Delivery app",
+      "ratings": [
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 4,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        },
+        {
+          "score": 3,
+          "note": ""
+        }
+      ]
+    }
+  ]
+}
