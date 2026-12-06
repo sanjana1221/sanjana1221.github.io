@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Compare · UX Audit</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="compare">
+    <a class="skip" href="#content">Skip to content</a>
+    <div class="app">
+      <aside class="sidebar" id="sidebar"></aside>
+      <div class="content">
+        <header class="topbar">
+          <button
+            class="menu-btn"
+            id="menu-btn"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="drawer"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <path
+                d="M4 6h16M4 12h16M4 18h16"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+          <h1 class="sr-only">Compare</h1>
+          <div class="top-actions">
+            <a
+              class="icon-btn saved-link"
+              href="saved.html"
+              aria-label="Saved case studies"
+            >
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                <path
+                  d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span class="saved-count" aria-hidden="true"></span>
+            </a>
+            <a
+              class="icon-btn round profile-link"
+              href="profile.html"
+              aria-label="Your profile"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <circle
+                  cx="12"
+                  cy="8"
+                  r="4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <path
+                  d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </a>
+          </div>
+        </header>
+
+        <main class="wrap" id="content">
+          <p id="status" role="status">Loading the audit…</p>
+
+          <section class="picker" aria-labelledby="pick-title">
+            <div class="picker-head">
+              <h2 id="pick-title">Choose products to compare</h2>
+              <div class="picker-actions">
+                <button class="link-btn" id="pick-all">Select all</button>
+                <button class="link-btn" id="pick-none">Clear</button>
+              </div>
+            </div>
+            <div
+              id="chips"
+              class="chips"
+              role="group"
+              aria-label="Products to compare"
+            ></div>
+          </section>
+
+          <div class="controls">
+            <div class="tabs" role="tablist" aria-label="Choose a view">
+              <button
+                role="tab"
+                id="tab-heatmap"
+                aria-controls="view-heatmap"
+                aria-selected="true"
+                data-view="heatmap"
+              >
+                Heatmap
+              </button>
+              <button
+                role="tab"
+                id="tab-ranking"
+                aria-controls="view-ranking"
+                aria-selected="false"
+                tabindex="-1"
+                data-view="ranking"
+              >
+                Ranking
+              </button>
+            </div>
+            <div id="legend" class="legend" aria-label="Score colour key"></div>
+          </div>
+
+          <p id="verdict" class="verdict" aria-live="polite"></p>
+
+          <section
+            id="view-heatmap"
+            role="tabpanel"
+            aria-labelledby="tab-heatmap"
+            class="panel"
+          >
+            <svg
+              id="heatmap"
+              role="group"
+              aria-label="Heatmap of heuristic scores for the chosen products. Each row is a button."
+            ></svg>
+            <ol id="hkey" class="hkey" aria-label="Heuristic names"></ol>
+          </section>
+          <section
+            id="view-ranking"
+            role="tabpanel"
+            aria-labelledby="tab-ranking"
+            class="panel"
+            hidden
+          >
+            <svg
+              id="ranking"
+              role="img"
+              aria-label="Bar chart ranking the chosen products by average score"
+            ></svg>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <dialog id="drawer" class="drawer" aria-label="Menu"></dialog>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

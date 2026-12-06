@@ -1,0 +1,572 @@
+{
+  "product": "Airbnb",
+  "type": "Travel app",
+  "howToEdit": "kind is issue or strength. severity is minor, major or critical (issues only). heuristic is 1-10, matching audit.json. Findings are drafts written from the screens: check and edit them.",
+  "flows": [
+    {
+      "id": "explore",
+      "name": "Explore",
+      "summary": "Browsing before searching: the Homes, Experiences and Services tabs, personalised rows and promotions.",
+      "steps": [
+        {
+          "title": "Explore home: Homes tab",
+          "screenshot": "img/airbnb/explore-01.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 2,
+              "severity": "minor",
+              "note": "Prices show a total “for 2 nights” before any dates are chosen, so it isn't clear which nights the price is for."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "The heart on every card saves a stay to a wishlist in one tap."
+            }
+          ]
+        },
+        {
+          "title": "Rows based on your location",
+          "screenshot": "img/airbnb/explore-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Rows like “Stay near Stanford University” and “Menlo Park homes with free cancellation” are based on where you are, so you don't have to type anything to start."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 7,
+              "severity": "minor",
+              "note": "Rows scroll sideways with the last card cut off at the edge. That's the only hint there's more, and swiping through long rows is slow."
+            }
+          ]
+        },
+        {
+          "title": "“One price, all fees included” message",
+          "screenshot": "img/airbnb/explore-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "A plain message explains that prices now include all fees, so totals won't jump at checkout."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "It covers the whole screen the moment the app opens, before the user has done anything."
+            }
+          ]
+        },
+        {
+          "title": "“Prices include all fees” reminder",
+          "screenshot": "img/airbnb/explore-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "A small pill keeps reminding users that prices include fees, without blocking the screen."
+            }
+          ]
+        },
+        {
+          "title": "End of a row: See all",
+          "screenshot": "img/airbnb/explore-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "A “See all” card at the end of each row leads to the full list, instead of making people swipe through everything."
+            }
+          ]
+        },
+        {
+          "title": "Continue searching and promotions",
+          "screenshot": "img/airbnb/explore-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "“Continue searching for homes in Menlo Park” brings back the last search with its dates and guests."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "A “Get 15% Airbnb credit” hotel promotion sits between listing rows and competes with the stays."
+            }
+          ]
+        },
+        {
+          "title": "Experiences tab",
+          "screenshot": "img/airbnb/explore-07.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "The Experiences tab also shows “Find services near you”, which blurs the line between the Experiences and Services tabs."
+            }
+          ]
+        },
+        {
+          "title": "Experiences: recently viewed",
+          "screenshot": "img/airbnb/explore-08.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "“Recently viewed” brings back experiences you looked at, so you don't have to remember them."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "A dot on the Wishlists tab shows something new was added."
+            }
+          ]
+        },
+        {
+          "title": "Services tab with a car rental promotion",
+          "screenshot": "img/airbnb/explore-09.jpg",
+          "branch": "Browse cars opens the car rental sign-up sheet.",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "major",
+              "note": "When the category bar scrolls to Services, “All” slides off the left edge, so there's no visible way back to the full feed."
+            }
+          ]
+        },
+        {
+          "title": "Car rental sign-up sheet",
+          "screenshot": "img/airbnb/explore-10.jpg",
+          "branch": "Continue goes to car rentals. Close returns to Services.",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 1,
+              "severity": "major",
+              "note": "Pressing Continue shares your data with CarTrawler, a partner company, but that's only stated in small grey text under the button."
+            }
+          ]
+        },
+        {
+          "title": "Services: categories",
+          "screenshot": "img/airbnb/explore-11.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Services appear as picture tiles with plain labels (Car rentals, Photography, Chefs), so they're easy to recognise at a glance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trips",
+      "name": "Trips",
+      "summary": "Opening the Trips tab for the first time: the empty state, the new-feature introduction and the list of trips.",
+      "steps": [
+        {
+          "title": "Starting point: Explore",
+          "screenshot": "img/airbnb/trips-01.jpg",
+          "branch": "Tap Trips in the bottom bar.",
+          "notes": []
+        },
+        {
+          "title": "Trips with nothing booked",
+          "screenshot": "img/airbnb/trips-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "The empty state explains what Trips is for and what will appear after you book, instead of showing a blank page."
+            }
+          ]
+        },
+        {
+          "title": "“New in Trips” introduction",
+          "screenshot": "img/airbnb/trips-03.jpg",
+          "branch": "Let's go opens the trips map.",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "Another full-screen introduction stands between the user and their trips, much like the fees message on Explore."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 1,
+              "severity": "minor",
+              "note": "That places you save can be seen by everyone on a shared trip is only mentioned in small grey text under the button."
+            }
+          ]
+        },
+        {
+          "title": "Trips list on the map",
+          "screenshot": "img/airbnb/trips-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Each trip card shows a photo, the place, the dates and who's going, so trips are easy to tell apart at a glance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reservation",
+      "name": "Reservation details",
+      "summary": "From a trip to its reservation: itinerary, check-in details, rules, directions, payment and help.",
+      "steps": [
+        {
+          "title": "Trip pinned on the map",
+          "screenshot": "img/airbnb/reservation-01.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "The trip sits on the map with its name and year, so it's easy to find again."
+            }
+          ]
+        },
+        {
+          "title": "Trip itinerary",
+          "screenshot": "img/airbnb/reservation-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Check-in (after 3:00 PM) and checkout (before 12:00 PM) are laid out as a day-by-day timeline."
+            }
+          ]
+        },
+        {
+          "title": "Map with nearby categories",
+          "screenshot": "img/airbnb/reservation-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Shortcuts like Restaurants and Groceries show what's near your stay in one tap."
+            }
+          ]
+        },
+        {
+          "title": "Itinerary with trip stamp",
+          "screenshot": "img/airbnb/reservation-04.jpg",
+          "branch": "Tap Your stay to open the reservation.",
+          "notes": []
+        },
+        {
+          "title": "Reservation: home in the trip",
+          "screenshot": "img/airbnb/reservation-05.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "The place is spelled “Parongpong” on the reservation but “Parompong” on the trip, which makes it look like two different places."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "A clear check-in and checkout card shows both dates and times side by side."
+            }
+          ]
+        },
+        {
+          "title": "A pending reservation",
+          "screenshot": "img/airbnb/reservation-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "“Your reservation is pending” explains the request went to the host and says when to expect an answer (within 24 hours)."
+            }
+          ]
+        },
+        {
+          "title": "Reservation details",
+          "screenshot": "img/airbnb/reservation-07.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "The cancellation policy gives exact dates and times instead of vague rules."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "“Get a PDF for visa purposes” is a handy shortcut for travellers who need proof of stay."
+            }
+          ]
+        },
+        {
+          "title": "Details of a pending request",
+          "screenshot": "img/airbnb/reservation-08.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Withdraw request” lets you back out while the host hasn't answered yet."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "Times and dates are written differently between reservations (“15:00” and “Fri 25 Sept” here, “3:00 PM” and “Mon, Aug 4” elsewhere), even though both are in the same app."
+            }
+          ]
+        },
+        {
+          "title": "Rules and instructions",
+          "screenshot": "img/airbnb/reservation-09.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "The house rules are cut off mid-list, so labels like “Turn things off:” and “Return keys:” appear with nothing after them until you tap Show more."
+            }
+          ]
+        },
+        {
+          "title": "Getting there",
+          "screenshot": "img/airbnb/reservation-10.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "“We'll send you the exact address in 36 days” says exactly when the address will arrive."
+            }
+          ]
+        },
+        {
+          "title": "Payment info and support",
+          "screenshot": "img/airbnb/reservation-11.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "Contact Airbnb Support and the Help Center are right inside the reservation, with 24/7 help."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "“Get receipt” sits next to the amount paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "name": "Searching places",
+      "summary": "Searching for places near your stay from the trip map.",
+      "steps": [
+        {
+          "title": "Trip map",
+          "screenshot": "img/airbnb/places-01.jpg",
+          "branch": "Tap Search the map.",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Category chips at the bottom of the map are one-tap shortcuts to common searches."
+            }
+          ]
+        },
+        {
+          "title": "Search with suggestions",
+          "screenshot": "img/airbnb/places-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Nearby categories (Restaurants, Groceries, Shopping…) are listed, so you can pick one instead of typing."
+            }
+          ]
+        },
+        {
+          "title": "Results on the map and in a list",
+          "screenshot": "img/airbnb/places-03.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 6,
+              "severity": "minor",
+              "note": "Shops use the same blue cart icon on the map and only some have names, so you have to tap pins to tell them apart."
+            }
+          ]
+        },
+        {
+          "title": "Full results list",
+          "screenshot": "img/airbnb/places-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Every result has a heart, so you can save a place without opening it."
+            }
+          ]
+        },
+        {
+          "title": "A place, with travel time",
+          "screenshot": "img/airbnb/places-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The map shows the route from your stay and the drive time (20 min), right next to Add to itinerary and Get directions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itinerary",
+      "name": "Adding a place to the itinerary",
+      "summary": "Adding a saved place to a day of the trip.",
+      "steps": [
+        {
+          "title": "Place card",
+          "screenshot": "img/airbnb/itinerary-01.jpg",
+          "branch": "Tap Add to itinerary.",
+          "notes": []
+        },
+        {
+          "title": "Pick a day",
+          "screenshot": "img/airbnb/itinerary-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "The calendar opens on the trip's first day and highlights only your trip dates (4–6 Aug), so it's hard to pick a wrong day."
+            }
+          ]
+        },
+        {
+          "title": "Choose 6 August",
+          "screenshot": "img/airbnb/itinerary-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "Adding a time is optional, so you can save the day first and decide later."
+            }
+          ]
+        },
+        {
+          "title": "Place card after saving",
+          "screenshot": "img/airbnb/itinerary-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The card now shows a “6 Aug” label and the button changes to Reschedule, so you can see it worked."
+            }
+          ]
+        },
+        {
+          "title": "Place on the trip map",
+          "screenshot": "img/airbnb/itinerary-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The place appears on the map with its date and a heart."
+            }
+          ]
+        },
+        {
+          "title": "Itinerary with the new place",
+          "screenshot": "img/airbnb/itinerary-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "The place is added to Wednesday between check-in and checkout, so the whole trip reads as one plan."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 7,
+              "severity": "minor",
+              "note": "Moving or removing the place is hidden in a small “…” menu on the card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "login",
+      "name": "Login and security",
+      "summary": "Account settings, password and account options, and sharing access with people you trust.",
+      "steps": [
+        {
+          "title": "Account settings",
+          "screenshot": "img/airbnb/login-01.jpg",
+          "branch": "Login & security opens the Login tab.",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 4,
+              "note": "A standard settings list, with an icon, a label and an arrow on every row, works like the phone's own Settings app."
+            }
+          ]
+        },
+        {
+          "title": "Login & security: Login tab",
+          "screenshot": "img/airbnb/login-02.jpg",
+          "branch": "Shared access tab, or Deactivate to close the account.",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The password row shows when it was last changed (“Last updated 5 days ago”)."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "The “Keeping your account secure” card takes up a lot of space but gives you nothing to do on this screen."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "“This action cannot be undone” warns about deactivating before you start."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "“Deactivate” looks like any other link instead of being shown as a destructive action (usually red), so it doesn't stand out from “Update”."
+            }
+          ]
+        },
+        {
+          "title": "Login & security: Shared access tab",
+          "screenshot": "img/airbnb/login-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "Plain-language help explains exactly what sharing means: the other person gets full access and can change reservations and send messages for you."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 1,
+              "severity": "minor",
+              "note": "With nobody added, the tab doesn't say so (for example “No one has access to your account”), so it isn't clear whether anyone does."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Profile · UX Audit</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="profile">
+    <a class="skip" href="#content">Skip to content</a>
+    <div class="app">
+      <aside class="sidebar" id="sidebar"></aside>
+      <div class="content">
+        <header class="topbar">
+          <button
+            class="menu-btn"
+            id="menu-btn"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="drawer"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <path
+                d="M4 6h16M4 12h16M4 18h16"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+          <h1 class="sr-only">Profile</h1>
+          <div class="top-actions">
+            <a
+              class="icon-btn saved-link"
+              href="saved.html"
+              aria-label="Saved case studies"
+            >
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                <path
+                  d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span class="saved-count" aria-hidden="true"></span>
+            </a>
+            <a
+              class="icon-btn round profile-link"
+              href="profile.html"
+              aria-label="Your profile"
+              aria-current="page"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <circle
+                  cx="12"
+                  cy="8"
+                  r="4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <path
+                  d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </a>
+          </div>
+        </header>
+
+        <main class="wrap" id="content">
+          <section class="coming-soon" aria-labelledby="soon-title">
+            <h2 id="soon-title">Coming soon</h2>
+          </section>
+          <!-- Full profile (My evaluations, Your patterns, Saved, Your data) is paused for now.
+          <p id="status" role="status">Loading…</p>
+          <section class="profile" aria-labelledby="profile-title">
+            <div class="profile-head">
+              <div>
+                <p class="eyebrow">Profile</p>
+                <h2 id="profile-title">Your workspace</h2>
+              </div>
+              <p class="device-note">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+                Everything here is stored on this device only.
+              </p>
+            </div>
+
+            <section class="pf-section" aria-labelledby="ev-title">
+              <div class="pf-head">
+                <h3 id="ev-title">My evaluations</h3>
+                <a class="btn primary" href="diy.html"
+                  ><span aria-hidden="true">+</span> New evaluation</a
+                >
+              </div>
+              <ul id="evals" class="eval-list"></ul>
+            </section>
+
+            <section class="pf-section" aria-labelledby="pat-title">
+              <div class="pf-head">
+                <h3 id="pat-title">Your patterns</h3>
+              </div>
+              <p id="pat-lede" class="pat-lede"></p>
+              <ol id="patterns" class="patterns"></ol>
+            </section>
+
+            <section class="pf-section" aria-labelledby="sv-title">
+              <div class="pf-head">
+                <h3 id="sv-title">Saved case studies</h3>
+                <a class="text-link" href="saved.html">View all →</a>
+              </div>
+              <ul id="saved-mini" class="saved-mini"></ul>
+            </section>
+
+            <section class="pf-section" aria-labelledby="data-title">
+              <h3 id="data-title">Your data</h3>
+              <p class="sub">
+                There's no account and nothing is sent to a server. Your
+                evaluations and saved studies live in this browser, so they
+                won't appear on another device.
+              </p>
+              <div class="res-actions">
+                <button id="dl-data" class="btn">Download all my data</button>
+                <button id="clear-data" class="btn danger">Clear all data</button>
+              </div>
+            </section>
+          </section>
+          -->
+        </main>
+      </div>
+    </div>
+
+    <dialog id="drawer" class="drawer" aria-label="Menu"></dialog>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
