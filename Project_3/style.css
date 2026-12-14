@@ -1234,34 +1234,105 @@ dialog::backdrop {
   color: var(--accent);
 }
 
-/* Image placeholders: swap each for an <img> when the picture is ready */
-.img-ph {
+/* Learn page pictures */
+.learn-hero {
   margin: 0;
 }
-.img-ph-box {
-  aspect-ratio: 16 / 9;
-  border: 2px dashed var(--line);
+.learn-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
   border-radius: 18px;
-  background: var(--tile);
+}
+.h-shot {
+  margin: 0;
+}
+.h-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+/* "Where it comes from" timeline */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 12px;
+}
+.timeline li {
+  flex: 1;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
+  gap: 6px;
   padding: 16px;
-  text-align: center;
-  color: var(--mute);
-}
-.img-ph-box span {
-  font-weight: 600;
-  font-size: 0.9rem;
-}
-.img-ph-box small {
-  font-size: 0.8rem;
-}
-.img-ph.small .img-ph-box {
-  aspect-ratio: 16 / 7;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
   border-radius: 12px;
+}
+.t-year {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+/* Annotated screenshot: picture beside its numbered list */
+.annotated {
+  margin: 0;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+.annotated img {
+  flex: none;
+  width: 220px;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+}
+.annotated figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.annotated-title {
+  margin: 0;
+  font-weight: 700;
+}
+.annotated ol {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.annotated .tag {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #1d2a66;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+@media (max-width: 640px) {
+  .timeline,
+  .annotated {
+    flex-direction: column;
+  }
+  .annotated img {
+    width: 100%;
+    max-width: 260px;
+  }
 }
 
 /* Table of contents */
@@ -1451,9 +1522,6 @@ dialog::backdrop {
     position: static;
     width: 100%;
   }
-}
-.img-ph.wide .img-ph-box {
-  aspect-ratio: 21 / 9;
 }
 
 /* App-icon logos (like Resy's) fill the whole square */

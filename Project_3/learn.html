@@ -86,12 +86,9 @@
                 <p class="article-meta">About a 6 minute read</p>
               </header>
 
-              <figure class="img-ph wide">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Hero image: someone reviewing an app screen with a checklist</small>
-                  </div>
-                </figure>
+              <figure class="learn-hero">
+                <img src="img/learn/hero.jpg" alt="Screens from four of the audited apps: Airbnb, Beli, DoorDash and Etsy" width="1680" height="720" />
+              </figure>
 
 
               <section id="what" aria-labelledby="what-h">
@@ -123,145 +120,113 @@
                   The heuristics are deliberately broad. They aren't strict
                   guidelines for one kind of product, so the same 10 work for a
                   website, a phone app or a kiosk. That's what makes it possible
-                  to compare very different checkouts on this site with one
-                  yardstick.
+                  to compare very different apps on this site, from food
+                  delivery to music streaming, with one yardstick.
                 </p>
               </section>
 
-              <figure class="img-ph wide">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Portrait or illustration: Jakob Nielsen and the 10 heuristics</small>
-                  </div>
-                </figure>
+              <ol class="timeline" aria-label="How the method developed">
+                <li><span class="t-year">1990</span><span>Jakob Nielsen and Rolf Molich introduce heuristic evaluation.</span></li>
+                <li><span class="t-year">1994</span><span>Nielsen refines the list into the 10 usability heuristics.</span></li>
+                <li><span class="t-year">Today</span><span>Nielsen Norman Group keeps the heuristics up to date, and teams use them everywhere.</span></li>
+              </ol>
 
               <section id="ten" aria-labelledby="ten-h">
                 <h3 id="ten-h">Nielsen's 10 heuristics</h3>
                 <p>
                   Here is each heuristic in plain language, with a real example
-                  from this site's audit of Resy.
-                  <a href="flows.html?p=resy">See all of Resy's findings</a>.
+                  from one of the apps audited on this site.
                 </p>
                 <ol class="h-grid">
               <li class="h-card" id="h1">
                 <span class="h-num" aria-hidden="true">1</span>
                 <h4>Visibility of system status</h4>
                 <p>People should always know what is happening. After every tap or click, the product should respond quickly and clearly.</p>
-                <figure class="img-ph small">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Example of heuristic 1</small>
-                  </div>
+                <figure class="h-shot">
+                  <img src="img/learn/h1.jpg" alt="Beli “unlock features” card showing 4 of 5 checkmarks and an Invite friends button" width="640" height="400" loading="lazy" />
                 </figure>
-                <p class="h-example"><strong>In this audit:</strong> Resy confirms when a Notify alert is saved, so you know your request went through.</p>
+                <p class="h-example"><strong>In this audit:</strong> Beli says “Unlock features as friends join (4/5)” but never says which features are locked or how many friends you still need. <a href="flows.html?p=beli">See Beli’s audit</a></p>
               </li>
               <li class="h-card" id="h2">
                 <span class="h-num" aria-hidden="true">2</span>
                 <h4>Match between system and the real world</h4>
                 <p>Use the words and ideas your users already know, not company jargon, and put things in the order people expect.</p>
-                <figure class="img-ph small">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Example of heuristic 2</small>
-                  </div>
+                <figure class="h-shot">
+                  <img src="img/learn/h2.jpg" alt="DoorDash phone number field with the country code set to +65 and a Singapore flag" width="640" height="400" loading="lazy" />
                 </figure>
-                <p class="h-example"><strong>In this audit:</strong> Resy's “Custom celebration” option gives no hint of what to write or what the restaurant will do with it.</p>
+                <p class="h-example"><strong>In this audit:</strong> DoorDash starts the phone field on +65, Singapore’s country code, so a US user has to change it before typing their number. <a href="flows.html?p=doordash">See DoorDash’s audit</a></p>
               </li>
               <li class="h-card" id="h3">
                 <span class="h-num" aria-hidden="true">3</span>
                 <h4>User control and freedom</h4>
                 <p>Mistakes happen. People need an obvious way to go back, cancel or undo without starting over.</p>
-                <figure class="img-ph small">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Example of heuristic 3</small>
-                  </div>
+                <figure class="h-shot">
+                  <img src="img/learn/h3.jpg" alt="Airbnb tab bar showing Homes, Experiences and Services, with no “All” option visible" width="640" height="400" loading="lazy" />
                 </figure>
-                <p class="h-example"><strong>In this audit:</strong> Resy's Reserve button looks ready to press, but you can't continue until you add a card and give consent.</p>
+                <p class="h-example"><strong>In this audit:</strong> When Airbnb’s tab bar scrolls to Services, “All” slides off the screen, so there’s no visible way back to the full feed. <a href="flows.html?p=airbnb">See Airbnb’s audit</a></p>
               </li>
               <li class="h-card" id="h4">
                 <span class="h-num" aria-hidden="true">4</span>
                 <h4>Consistency and standards</h4>
                 <p>Things that look the same should work the same, inside the product and compared with other products people use.</p>
-                <figure class="img-ph small">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Example of heuristic 4</small>
-                  </div>
+                <figure class="h-shot">
+                  <img src="img/learn/h4.jpg" alt="Spotify “Delete from Your Library?” dialog with a bright green Delete button" width="640" height="400" loading="lazy" />
                 </figure>
-                <p class="h-example"><strong>In this audit:</strong> Resy uses radio buttons for two separate consent choices, so picking one clears the other. Checkboxes are the standard.</p>
+                <p class="h-example"><strong>In this audit:</strong> Spotify makes Delete the big green button. Green usually means the safe, main action, not one that removes something. <a href="flows.html?p=spotify">See Spotify’s audit</a></p>
               </li>
               <li class="h-card" id="h5">
                 <span class="h-num" aria-hidden="true">5</span>
                 <h4>Error prevention</h4>
                 <p>The best error message is the one nobody sees. Design so mistakes are hard to make, and warn people before risky actions.</p>
-                <figure class="img-ph small">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Example of heuristic 5</small>
-                  </div>
+                <figure class="h-shot">
+                  <img src="img/learn/h5.jpg" alt="Etsy item details where the note that it is only a PDF pattern appears below the fold" width="640" height="400" loading="lazy" />
                 </figure>
-                <p class="h-example"><strong>In this audit:</strong> Resy only asks about allergies at the very end of booking, after you have already chosen a restaurant.</p>
+                <p class="h-example"><strong>In this audit:</strong> Etsy only says “this listing is for the digital PDF pattern, not the finished product” far down the page, after the photos of the finished bag. <a href="flows.html?p=etsy">See Etsy’s audit</a></p>
               </li>
               <li class="h-card" id="h6">
                 <span class="h-num" aria-hidden="true">6</span>
                 <h4>Recognition rather than recall</h4>
                 <p>Keep options and information visible so people don't have to remember them from one screen to the next.</p>
-                <figure class="img-ph small">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Example of heuristic 6</small>
-                  </div>
+                <figure class="h-shot">
+                  <img src="img/learn/h6.jpg" alt="Discord toolbar with a row of small unlabelled icons including the notification bell" width="640" height="400" loading="lazy" />
                 </figure>
-                <p class="h-example"><strong>In this audit:</strong> Resy's map pins have no names, so you have to tap each one to find out which restaurant it is.</p>
+                <p class="h-example"><strong>In this audit:</strong> Discord’s notification bell sits in a row of small icons with no labels, so you have to hover over each one to find it. <a href="flows.html?p=discord">See Discord’s audit</a></p>
               </li>
               <li class="h-card" id="h7">
                 <span class="h-num" aria-hidden="true">7</span>
                 <h4>Flexibility and efficiency of use</h4>
                 <p>Offer shortcuts that speed up experienced users without getting in the way of beginners.</p>
-                <figure class="img-ph small">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Example of heuristic 7</small>
-                  </div>
+                <figure class="h-shot">
+                  <img src="img/learn/h7.jpg" alt="Beli sign-up screen asking only for a phone number" width="640" height="400" loading="lazy" />
                 </figure>
-                <p class="h-example"><strong>In this audit:</strong> Resy has no “use my current location” option when you search, so everyone types their location by hand.</p>
+                <p class="h-example"><strong>In this audit:</strong> Beli’s sign-up asks for phone, email, password, name and username one screen at a time, with no quick sign-in with Google or Apple. <a href="flows.html?p=beli">See Beli’s audit</a></p>
               </li>
               <li class="h-card" id="h8">
                 <span class="h-num" aria-hidden="true">8</span>
                 <h4>Aesthetic and minimalist design</h4>
                 <p>Every extra element competes for attention. Show what matters for the task and remove the rest.</p>
-                <figure class="img-ph small">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Example of heuristic 8</small>
-                  </div>
+                <figure class="h-shot">
+                  <img src="img/learn/h8.jpg" alt="DoorDash home screen with a row of category icons, two rows of cuisine chips and a Pizza slider" width="640" height="400" loading="lazy" />
                 </figure>
-                <p class="h-example"><strong>In this audit:</strong> Resy shows location-based categories before you have even set a location.</p>
+                <p class="h-example"><strong>In this audit:</strong> DoorDash’s home screen packs categories, two rows of cuisines, store sliders and promotions into one screen, so it’s hard to know where to start. <a href="flows.html?p=doordash">See DoorDash’s audit</a></p>
               </li>
               <li class="h-card" id="h9">
                 <span class="h-num" aria-hidden="true">9</span>
                 <h4>Help users recognize, diagnose and recover from errors</h4>
                 <p>Error messages should use plain language, say exactly what went wrong and suggest how to fix it.</p>
-                <figure class="img-ph small">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Example of heuristic 9</small>
-                  </div>
+                <figure class="h-shot">
+                  <img src="img/learn/h9.jpg" alt="Discord message box reading “You do not have permission to send messages in this channel”" width="640" height="400" loading="lazy" />
                 </figure>
-                <p class="h-example"><strong>In this audit:</strong> When Resy's filters find nothing, it doesn't suggest what to change or show similar places.</p>
+                <p class="h-example"><strong>In this audit:</strong> Discord only says “You do not have permission to send messages in this channel”, without saying why or where you can post instead. <a href="flows.html?p=discord">See Discord’s audit</a></p>
               </li>
               <li class="h-card" id="h10">
                 <span class="h-num" aria-hidden="true">10</span>
                 <h4>Help and documentation</h4>
                 <p>Ideally nobody needs help, but when they do, it should be easy to find and appear right where they are stuck.</p>
-                <figure class="img-ph small">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Example of heuristic 10</small>
-                  </div>
+                <figure class="h-shot">
+                  <img src="img/learn/h10.jpg" alt="Spotify sign-up form with “Why do we need your date of birth? Learn more” under the date field" width="640" height="400" loading="lazy" />
                 </figure>
-                <p class="h-example"><strong>In this audit:</strong> Resy's notes field for the restaurant has no placeholder text, so people don't know what is useful to write.</p>
+                <p class="h-example"><strong>Done well:</strong> Spotify puts “Why do we need your date of birth? Learn more” right under the question, where people wonder about it. <a href="flows.html?p=spotify">See Spotify’s audit</a></p>
               </li>
                 </ol>
               </section>
@@ -271,8 +236,8 @@
                 <ol class="steps">
                   <li>
                     <strong>Pick a task and a user.</strong> Be specific, for
-                    example “a first-time customer buying one item”. Every product
-                    on this site was reviewed on the same task: checkout.
+                    example “a first-time customer buying one item”. On this site, each app was reviewed on its own key flows, such
+                  as signing up, searching or placing an order.
                   </li>
                   <li>
                     <strong>Walk through the flow twice.</strong> First to get a
@@ -300,12 +265,19 @@
                 </p>
               </section>
 
-              <figure class="img-ph wide">
-                  <div class="img-ph-box">
-                    <span>Image placeholder</span>
-                    <small>Annotated screenshot: a checkout screen with problems marked</small>
-                  </div>
-                </figure>
+              <figure class="annotated">
+                <img src="img/learn/annotated.jpg" alt="DoorDash home screen with four numbered boxes marking problems, listed next to the image" width="640" height="1451" loading="lazy" />
+                <figcaption>
+                  <p class="annotated-title">What an annotated screenshot looks like</p>
+                  <ol>
+                    <li><strong>Cart icon at the top</strong> shows “1”. <span class="tag">H4 · major</span></li>
+                    <li><strong>A second, red cart</strong> beside the search bar also shows “1”, but goes somewhere else. <span class="tag">H4 · major</span></li>
+                    <li><strong>A long row of categories</strong> that scrolls off the screen. <span class="tag">H8 · major</span></li>
+                    <li><strong>Two more rows of cuisines</strong> straight underneath, all competing for attention. <span class="tag">H8 · major</span></li>
+                  </ol>
+                  <a href="flows.html?p=doordash">See DoorDash’s full audit</a>
+                </figcaption>
+              </figure>
 
               <section id="severity" aria-labelledby="severity-h">
                 <h3 id="severity-h">Rating how bad a problem is</h3>
