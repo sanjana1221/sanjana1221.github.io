@@ -1,0 +1,209 @@
+{
+  "product": "Etsy",
+  "type": "Marketplace app",
+  "howToEdit": "kind is issue or strength. severity is minor, major or critical (issues only). heuristic is 1-10, matching audit.json. Findings are drafts written from the screens: check and edit them.",
+  "flows": [
+    {
+      "id": "item",
+      "name": "Item detail",
+      "summary": "From the home screen to a product page, and everything below it: options, reviews, item details, delivery, the seller and similar items.",
+      "steps": [
+        {
+          "title": "Home",
+          "screenshot": "img/etsy/item-01.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "“Search for something special” and seasonal picks match how people shop for handmade gifts."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "The floating tab bar sits on top of the product cards, so names and prices at the bottom of the screen are partly hidden."
+            }
+          ]
+        },
+        {
+          "title": "Product page: jewellery charms",
+          "screenshot": "img/etsy/item-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Price, sale end date, discount and estimated delivery are all visible before scrolling."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "“Find similar” on the photo jumps to look-alike items in one tap."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 2,
+              "severity": "minor",
+              "note": "“Ratings (6.4k)” next to the item reads like ratings for this product, but it's the shop's rating count."
+            }
+          ]
+        },
+        {
+          "title": "Product page: crochet pattern",
+          "screenshot": "img/etsy/item-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "“Format: Digital” sits next to shipping and ratings, an early hint that this is a PDF, not a bag."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "“Pay over time with Klarna” is shown for a $3.30 item, which adds clutter where it isn't useful."
+            }
+          ]
+        },
+        {
+          "title": "Choosing options",
+          "screenshot": "img/etsy/item-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Add to cart, Buy it now and Make an offer give different ways to buy, side by side."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 5,
+              "severity": "minor",
+              "note": "Colour shows “Select an option”, but nothing on the Add to cart button tells you a choice is still needed."
+            }
+          ]
+        },
+        {
+          "title": "Reviews and shop ratings",
+          "screenshot": "img/etsy/item-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Separate bars for item quality, shipping and customer service make the rating easy to scan."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "“Multiple 5-star reviews this week” shows the shop is active right now."
+            }
+          ]
+        },
+        {
+          "title": "Item details",
+          "screenshot": "img/etsy/item-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Review filters like “Ease of use (95)” let you jump to the reviews you care about."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 5,
+              "severity": "major",
+              "note": "“This listing is for the digital download PDF pattern only, not the finished product” only appears far down, below the reviews. The photos at the top show a finished bag, so someone could buy it expecting the bag."
+            }
+          ]
+        },
+        {
+          "title": "Delivery and policies",
+          "screenshot": "img/etsy/item-07.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "“Instant download” explains when you'll get the files."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 9,
+              "note": "Etsy Purchase Protection explains what happens if something goes wrong, with a link to the terms."
+            }
+          ]
+        },
+        {
+          "title": "Meet your seller",
+          "screenshot": "img/etsy/item-08.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "Years on Etsy, typical response time and sales count help you trust a small shop."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "“Message seller” is right there if you have a question before buying."
+            }
+          ]
+        },
+        {
+          "title": "More from this shop",
+          "screenshot": "img/etsy/item-09.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "A “Viewed” tag marks items you've already looked at."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 4,
+              "note": "Add to cart stays pinned at the bottom as you scroll, so it's always in the same place."
+            }
+          ]
+        },
+        {
+          "title": "Related searches and similar items",
+          "screenshot": "img/etsy/item-10.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Related searches like “crochet purse pattern” give quick ways to keep browsing."
+            }
+          ]
+        },
+        {
+          "title": "Ships for free and more finds",
+          "screenshot": "img/etsy/item-11.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "Row after row of similar recommendations makes the page very long, and much of it repeats the same kind of item."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 2,
+              "severity": "minor",
+              "note": "Ads are mixed into the recommendations, marked only by a small “Ad” tag on each photo."
+            }
+          ]
+        },
+        {
+          "title": "Bottom of the page",
+          "screenshot": "img/etsy/item-12.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "minor",
+              "note": "“Report this item” is at the very bottom of a long page, so it's hard to find if something is wrong with a listing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

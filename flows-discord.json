@@ -1,0 +1,530 @@
+{
+  "product": "Discord",
+  "type": "Community chat website",
+  "device": "desktop",
+  "howToEdit": "kind is issue or strength. severity is minor, major or critical (issues only). heuristic is 1-10, matching audit.json. The main findings come from Group 8's Discord heuristic evaluation (Gowda, Lakhani, Mangapuram, Patel and Kannan); the rest are drafts written from the screens: check and edit them. device: desktop shows the screenshots wide.",
+  "flows": [
+    {
+      "id": "server",
+      "name": "Creating a server",
+      "summary": "Setting up a new server, from choosing who it's for to the welcome screen.",
+      "steps": [
+        {
+          "title": "“Tell us more about your server”",
+          "screenshot": "img/discord/server-01.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "“For a club or community” vs “For me and my friends” is the first hint that Discord has both servers and group chats that overlap. New users often can't tell when to use which."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Not sure? You can skip this question for now” lets you move on without deciding."
+            }
+          ]
+        },
+        {
+          "title": "Customise your server",
+          "screenshot": "img/discord/server-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“You can always change it later” takes the pressure off the name and icon."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "The name is pre-filled (“Alex Smith's server”), so Create works straight away."
+            }
+          ]
+        },
+        {
+          "title": "Name and icon added",
+          "screenshot": "img/discord/server-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The uploaded icon shows straight away in the preview circle."
+            }
+          ]
+        },
+        {
+          "title": "Welcome to your new server",
+          "screenshot": "img/discord/server-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "A checklist (invite friends, add an icon, send your first message) and a “Getting Started guide” link show what to do next."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Finished steps get a green tick."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "name": "Creating channels",
+      "summary": "Adding a text channel, making it private and choosing who can see it.",
+      "steps": [
+        {
+          "title": "Create channel: choose a type",
+          "screenshot": "img/discord/channels-01.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Text and Voice are shown with a # and a speaker icon, plus a one-line description each, so you recognise the right type instead of remembering it."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "Create Channel stays disabled until the channel has a name."
+            }
+          ]
+        },
+        {
+          "title": "Naming the channel",
+          "screenshot": "img/discord/channels-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "The # in front of the name field shows how the channel will appear in the sidebar."
+            }
+          ]
+        },
+        {
+          "title": "Private channel",
+          "screenshot": "img/discord/channels-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Turning on Private Channel changes the button from “Create Channel” to “Next”, so you know there's one more step."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "“Only selected members and roles will be able to view this channel” explains the toggle in plain words."
+            }
+          ]
+        },
+        {
+          "title": "Add members or roles",
+          "screenshot": "img/discord/channels-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Roles and members are listed with checkboxes, so you pick from a list instead of typing names."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Skip” lets you create the channel now and add people later."
+            }
+          ]
+        },
+        {
+          "title": "Members and roles selected",
+          "screenshot": "img/discord/channels-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Selected roles and members appear as chips at the top, so you can check your choice before creating."
+            }
+          ]
+        },
+        {
+          "title": "Sidebar after adding channels",
+          "screenshot": "img/discord/channels-06.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "major",
+              "note": "Every channel sits in one long list. As servers grow, the sidebar gets cluttered and people have to scroll to find the channel they need."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 6,
+              "severity": "minor",
+              "note": "The server bar on the far left shows only icons, with no names, so users have to remember which icon is which server."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "name": "Joining a server",
+      "summary": "Finding a public server, previewing it, answering its questions and agreeing to the rules.",
+      "steps": [
+        {
+          "title": "Discover: searching for servers",
+          "screenshot": "img/discord/join-01.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Search with category filters (Gaming, Books, Entertainment) makes finding a community quick."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Each card shows how many members are online and in total, so you can tell how active a server is."
+            }
+          ]
+        },
+        {
+          "title": "Preview mode",
+          "screenshot": "img/discord/join-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "You can look around a server before joining; a banner says you're in preview mode, with a Join button."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "The Server Guide collects rules and an FAQ in one place."
+            }
+          ]
+        },
+        {
+          "title": "“Let's customize your experience”",
+          "screenshot": "img/discord/join-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "A short intro screen explains that the server will ask a few questions before you join."
+            }
+          ]
+        },
+        {
+          "title": "Onboarding question",
+          "screenshot": "img/discord/join-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "“Question 1 of 1” and a “Required” label show how many questions are left and which ones you must answer."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“I'd rather not tell” is offered for a personal question like age range."
+            }
+          ]
+        },
+        {
+          "title": "Read and agree to the rules",
+          "screenshot": "img/discord/join-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "You have to read the rules before Finish turns on, so members can't join without seeing them."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 1,
+              "severity": "minor",
+              "note": "The disabled Finish button only says “You must finish reading the rules to join” in small grey text, easy to miss."
+            }
+          ]
+        },
+        {
+          "title": "Inside the server",
+          "screenshot": "img/discord/join-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Invite links join you in one click; the invite card simply changes to “Joined”."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 9,
+              "severity": "major",
+              "note": "At the bottom, the message box says only “You do not have permission to send messages in this channel.” It doesn't say why, or which role or channel you should use instead."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 1,
+              "severity": "major",
+              "note": "Important posts like announcements are spread across many busy channels, so they quickly get buried and are hard to find later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roles",
+      "name": "Roles and members",
+      "summary": "Server settings: creating roles like Administrator and Leader, then adding members to them.",
+      "steps": [
+        {
+          "title": "Server settings",
+          "screenshot": "img/discord/roles-01.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 2,
+              "severity": "major",
+              "note": "The settings menu is a long list of about 25 items under headings like Expression, Apps and Moderation. Settings are deeply nested and use technical terms, which is hard for non-technical users."
+            }
+          ]
+        },
+        {
+          "title": "Roles: empty state",
+          "screenshot": "img/discord/roles-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "An illustration and “Use roles to group your server members and assign permissions” explain what roles are before you create one."
+            }
+          ]
+        },
+        {
+          "title": "Edit role: new role",
+          "screenshot": "img/discord/roles-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The preview shows how a member's name will look with this role, in light and dark themes."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "The Display, Permissions, Links and Manage Members tabs are small and grey, so it's easy to miss that permissions are set on a separate tab."
+            }
+          ]
+        },
+        {
+          "title": "Naming the role: unsaved changes",
+          "screenshot": "img/discord/roles-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "“Careful — you have unsaved changes!” appears at the bottom with Reset and Save Changes, so edits aren't lost by accident."
+            }
+          ]
+        },
+        {
+          "title": "Picking a colour",
+          "screenshot": "img/discord/roles-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Preset colours give a quick choice, and the picker allows any custom colour."
+            }
+          ]
+        },
+        {
+          "title": "Leader role options",
+          "screenshot": "img/discord/roles-06.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 2,
+              "severity": "major",
+              "note": "Role settings use Discord's own terms, like “@mention this role” and “Mention @everyone, @here, and All Roles”, and the Permissions tab uses labels like “Manage Roles” and “Administrator”. New admins can't tell what each one allows, which can lead to the wrong people getting control."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "“View Server As Role” lets you test what a role can see before giving it to people."
+            }
+          ]
+        },
+        {
+          "title": "Roles list",
+          "screenshot": "img/discord/roles-07.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "“Need help with permissions?” links to help from the roles page."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "Channel permissions can override server-wide ones, so admins can let a role chat in one channel and not another without making new roles."
+            }
+          ]
+        },
+        {
+          "title": "Manage members: no one yet",
+          "screenshot": "img/discord/roles-08.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "“No members were found. Add members to this role.” explains the empty list and links to the next step."
+            }
+          ]
+        },
+        {
+          "title": "Add members",
+          "screenshot": "img/discord/roles-09.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 5,
+              "severity": "major",
+              "note": "You add members by ticking names, up to 30 at a time. In a big server, such as a class with many similar usernames, this is slow and it's easy to pick the wrong person."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Chosen members appear as chips in the search box."
+            }
+          ]
+        },
+        {
+          "title": "Members added",
+          "screenshot": "img/discord/roles-10.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The tab updates to “Manage Members (2)” and lists who has the role, each with a remove button."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mute",
+      "name": "Muting a channel",
+      "summary": "Changing notifications for one channel and muting it for a while.",
+      "steps": [
+        {
+          "title": "Channel header",
+          "screenshot": "img/discord/mute-01.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 6,
+              "severity": "minor",
+              "note": "The bell icon for notifications sits in a row of small icons with no labels, so you have to hover to find it."
+            }
+          ]
+        },
+        {
+          "title": "Notification options",
+          "screenshot": "img/discord/mute-02.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "major",
+              "note": "Channels default to “All Messages”, so in busy servers people get constant pings until they find and change this setting for each server or channel."
+            }
+          ]
+        },
+        {
+          "title": "Mute for a set time",
+          "screenshot": "img/discord/mute-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Mute lengths from 15 minutes to “Until I turn it back on” let you quiet a channel without forgetting to turn it back on."
+            }
+          ]
+        },
+        {
+          "title": "Channel muted",
+          "screenshot": "img/discord/mute-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The bell gets a line through it to show the channel is muted."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 1,
+              "severity": "minor",
+              "note": "That crossed-out bell is the only sign the channel is muted; it's small and easy to miss."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delete",
+      "name": "Deleting a message",
+      "summary": "Deleting a message from a direct message conversation.",
+      "steps": [
+        {
+          "title": "Message menu",
+          "screenshot": "img/discord/delete-01.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 5,
+              "severity": "minor",
+              "note": "Delete Message sits in a long menu of everyday actions like Speak Message and Copy Message Link, so it's easy to hit by mistake. It's in red, which helps a little."
+            }
+          ]
+        },
+        {
+          "title": "“Are you sure?”",
+          "screenshot": "img/discord/delete-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "The confirmation shows the message you're about to delete, so you can check it's the right one."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 5,
+              "severity": "minor",
+              "note": "A tip in the same box teaches you to hold Shift to skip this confirmation, which makes accidental deletes easier."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "minor",
+              "note": "There's no undo after deleting, and the dialog doesn't say the message can't be recovered."
+            }
+          ]
+        },
+        {
+          "title": "Message deleted",
+          "screenshot": "img/discord/delete-03.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 1,
+              "severity": "minor",
+              "note": "The message just disappears, with no confirmation that it was deleted."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

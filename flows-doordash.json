@@ -1,0 +1,352 @@
+{
+  "product": "DoorDash",
+  "type": "Delivery app",
+  "howToEdit": "kind is issue or strength. severity is minor, major or critical (issues only). heuristic is 1-10, matching audit.json. The main findings come from two design critiques of the DoorDash iOS app on IXD@Pratt (Nallu Kannan and Wenjia Liu, September 2023), mapped onto these screens. The rest are drafts written from the screens: check and edit them.",
+  "flows": [
+    {
+      "id": "onboarding",
+      "name": "Onboarding",
+      "summary": "Signing up with a phone number, verifying it, then a series of setup screens before adding an address.",
+      "steps": [
+        {
+          "title": "Welcome: enter phone number",
+          "screenshot": "img/doordash/onboarding-01.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Search nearby” lets you browse restaurants without signing in first."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Google, Facebook and Apple sign-in sit right below the phone field."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 2,
+              "severity": "minor",
+              "note": "The country code is pre-set to +65 (Singapore) for a US user, so most people have to change it before typing their number."
+            }
+          ]
+        },
+        {
+          "title": "Choosing a country",
+          "screenshot": "img/doordash/onboarding-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "The country list shows flags and codes, so you pick your country instead of remembering its code."
+            }
+          ]
+        },
+        {
+          "title": "Sign in",
+          "screenshot": "img/doordash/onboarding-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 4,
+              "note": "Sign In and Sign Up sit side by side as a toggle at the top, a familiar pattern."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "A loading spinner shows the app is checking your number."
+            }
+          ]
+        },
+        {
+          "title": "Sign up form",
+          "screenshot": "img/doordash/onboarding-04.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 2,
+              "severity": "minor",
+              "note": "The fine print under the form says that signing up includes “a waiver of your jury trial right”. It's an important legal term hidden in small grey text."
+            }
+          ]
+        },
+        {
+          "title": "Verify phone number",
+          "screenshot": "img/doordash/onboarding-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The message shows which number the code went to and that it expires in 30 minutes."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 9,
+              "note": "“Resend code” and “Get phone call instead” help if the text doesn't arrive."
+            }
+          ]
+        },
+        {
+          "title": "Code entered",
+          "screenshot": "img/doordash/onboarding-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "Number-only keypads for phone and code fields block typing letters by mistake, a point the IXD@Pratt critique also praised at checkout."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The button turns into a tick once the code is accepted."
+            }
+          ]
+        },
+        {
+          "title": "“Unlock deals for your order!”",
+          "screenshot": "img/doordash/onboarding-07.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "After signing up there are five more setup screens before you see any restaurants, each pushing deals or permissions."
+            }
+          ]
+        },
+        {
+          "title": "Live order updates",
+          "screenshot": "img/doordash/onboarding-08.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "A progress bar across the top shows how many setup steps are left."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "minor",
+              "note": "Both toggles (order updates and marketing deals) are switched on by default, so you have to turn off the marketing one yourself."
+            }
+          ]
+        },
+        {
+          "title": "$0 delivery fee on your first order",
+          "screenshot": "img/doordash/onboarding-09.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Not now” lets you skip marketing texts."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "“Agree” is a big red button while the consent terms are in tiny print, so it's easy to sign up for marketing texts without reading what you agreed to."
+            }
+          ]
+        },
+        {
+          "title": "Tell us what you like",
+          "screenshot": "img/doordash/onboarding-10.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Cuisines are shown as tappable chips with icons, so you choose instead of typing."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Chosen cuisines turn black and “Save preferences” turns red once you've picked something."
+            }
+          ]
+        },
+        {
+          "title": "Personalized ads",
+          "screenshot": "img/doordash/onboarding-11.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "minor",
+              "note": "This screen only has “Continue”, with no option to decline personalised ads on the screen itself."
+            }
+          ]
+        },
+        {
+          "title": "Add an address",
+          "screenshot": "img/doordash/onboarding-12.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Home and Work shortcuts make it quick to save the addresses you use most."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 7,
+              "severity": "minor",
+              "note": "The address, which DoorDash needs to show what delivers to you, comes last, after all the promotional screens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home",
+      "summary": "The home feed: categories, cuisines, saved stores, past orders, order tracking and promotions.",
+      "steps": [
+        {
+          "title": "Home feed",
+          "screenshot": "img/doordash/home-01.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "major",
+              "note": "The home screen is packed: a row of categories, two rows of cuisines, store sliders, promotions and a floating search bar all compete for attention. The IXD@Pratt critique calls this “featuritis”: it's hard to decide what to do."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Every category icon has a text label (Deals, Grocery, Sports), so you don't have to guess what an icon means."
+            }
+          ]
+        },
+        {
+          "title": "Personal greeting and saved stores",
+          "screenshot": "img/doordash/home-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Saved stores appear near the top, so you can reorder from favourites without searching."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Each store shows rating, distance and delivery time at a glance."
+            }
+          ]
+        },
+        {
+          "title": "More categories",
+          "screenshot": "img/doordash/home-03.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "The top row mixes very different things (Gaming, Health, Gift Cards, Gifts) next to food. In the IXD@Pratt critique, similar-looking filters behaved differently: one opened a new page and another filtered in place. It's hard to predict what each one does."
+            }
+          ]
+        },
+        {
+          "title": "Cart with an item",
+          "screenshot": "img/doordash/home-04.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "major",
+              "note": "There are two cart buttons: the cart icon at the top and the red cart beside the search bar, both showing “1”. In the IXD@Pratt critique, the two carts led to different places and their numbers meant different things (items vs open carts)."
+            }
+          ]
+        },
+        {
+          "title": "Tracking an order",
+          "screenshot": "img/doordash/home-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "A live tracking card at the top shows the arrival time and which stage the order is at."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "major",
+              "note": "Once a restaurant accepts an order, you can barely change or cancel it, which is a problem if you ordered by mistake (IXD@Pratt critique)."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "After “Place Order”, a short confirmation countdown lets you go back or cancel before the order is sent, which cuts mistaken orders."
+            }
+          ]
+        },
+        {
+          "title": "Search with Ask",
+          "screenshot": "img/doordash/home-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "“Your past orders” lets you reorder without remembering the store name."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "The search bar suggests examples (“Search fruit snack”) and offers an Ask option for more open questions."
+            }
+          ]
+        },
+        {
+          "title": "Switch to DashPass",
+          "screenshot": "img/doordash/home-07.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 2,
+              "severity": "minor",
+              "note": "The banner asks you to “Switch to” another account, but the account name is blank, so it's unclear what you're switching to."
+            }
+          ]
+        },
+        {
+          "title": "Promotions in the feed",
+          "screenshot": "img/doordash/home-08.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "Partner promotions like the Lyft ride offer and “Finish linking” sit among restaurants, adding more to an already busy screen."
+            }
+          ]
+        },
+        {
+          "title": "“DoorDash, now by text”",
+          "screenshot": "img/doordash/home-09.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "Example messages like “Get me my usual” show what ordering by text means in plain words."
+            }
+          ]
+        },
+        {
+          "title": "Drinks and sponsored picks",
+          "screenshot": "img/doordash/home-10.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "Rows paid for by stores are labelled “Sponsored”."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "Row after row of themed collections (thirst-quenching drinks, try something new) makes the page very long, and it's easy to lose your place."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

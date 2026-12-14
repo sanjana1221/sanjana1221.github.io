@@ -1,0 +1,529 @@
+{
+  "product": "Beli",
+  "type": "Restaurant app",
+  "howToEdit": "kind is issue or strength. severity is minor, major or critical (issues only). heuristic is 1-10, matching audit.json. The main issues come from my Beli heuristic evaluation (onboarding, the ranking comparison and unlocking features); the rest are drafts written from the screens: check and edit them.",
+  "flows": [
+    {
+      "id": "onboarding",
+      "name": "Onboarding",
+      "summary": "Signing up, from the welcome screens to the first list. The full sign-up takes about 30 screens before you reach the app.",
+      "steps": [
+        {
+          "title": "Welcome: Track and Discover",
+          "screenshot": "img/beli/onboarding-01.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "“Track” and “Discover” explain the app in plain words, over a map of real ranked restaurants."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Already have an account? Log in” sits right under Get started, so returning users don't have to go through sign-up."
+            }
+          ]
+        },
+        {
+          "title": "Phone number",
+          "screenshot": "img/beli/onboarding-02.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 7,
+              "severity": "major",
+              "note": "Sign-up starts with a phone number, then email, password, name and username, one screen each. There's no option to sign up with Google or Apple, which could skip most of these steps and even suggest restaurants you've been to."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "Submit stays disabled until a full number is typed."
+            }
+          ]
+        },
+        {
+          "title": "“You're in!”",
+          "screenshot": "img/beli/onboarding-03.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 2,
+              "severity": "minor",
+              "note": "“Judy thinks you have great taste! WTF is Judy?” is playful, but a new user doesn't know who Judy is or why she's on their sign-up screen."
+            }
+          ]
+        },
+        {
+          "title": "Email",
+          "screenshot": "img/beli/onboarding-04.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "Email gets a whole screen of its own, one more step before the user sees any restaurants."
+            }
+          ]
+        },
+        {
+          "title": "Create a password",
+          "screenshot": "img/beli/onboarding-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "The password rules are listed under the field and tick off as you type, so you know it's valid before you continue."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The eye icon lets you check what you typed."
+            }
+          ]
+        },
+        {
+          "title": "Your name",
+          "screenshot": "img/beli/onboarding-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "“This is how your friends will see you!” explains why the app needs your name."
+            }
+          ]
+        },
+        {
+          "title": "Username",
+          "screenshot": "img/beli/onboarding-07.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“You can always change this later” takes the pressure off choosing a username."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "A green tick shows the username is available before you continue."
+            }
+          ]
+        },
+        {
+          "title": "Add a profile photo",
+          "screenshot": "img/beli/onboarding-08.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "minor",
+              "note": "A profile photo is optional, but it takes two screens and a photo picker. It could wait until after the user has seen the app."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Not now” lets you skip it."
+            }
+          ]
+        },
+        {
+          "title": "Where are you eating most?",
+          "screenshot": "img/beli/onboarding-09.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Common cities are listed, so you pick one instead of typing it."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 7,
+              "severity": "minor",
+              "note": "The list is US cities only. Someone who has just moved, or lives outside these cities, has to dig into “Somewhere else”."
+            }
+          ]
+        },
+        {
+          "title": "Location permission",
+          "screenshot": "img/beli/onboarding-10.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The screen explains why Beli needs your location before the system prompt appears."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Not now” lets you continue without sharing location."
+            }
+          ]
+        },
+        {
+          "title": "Cuisines you don't like",
+          "screenshot": "img/beli/onboarding-11.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Nope, I like everything” is a one-tap way past an optional question."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "Asking what you *don't* like is clear and quick to answer."
+            }
+          ]
+        },
+        {
+          "title": "Find your friends",
+          "screenshot": "img/beli/onboarding-12.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "Three short points explain what connecting with friends gives you."
+            }
+          ]
+        },
+        {
+          "title": "“Are you sure you want to skip?”",
+          "screenshot": "img/beli/onboarding-13.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "minor",
+              "note": "Skipping contacts brings up a pop-up that tries to change your mind, with “Follow friends” as the bold option. Users who want to explore on their own are pushed to connect first."
+            }
+          ]
+        },
+        {
+          "title": "Invite your friends",
+          "screenshot": "img/beli/onboarding-14.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 1,
+              "severity": "major",
+              "note": "“Unlock hidden features when they join” doesn't say which features are locked or how many friends must join, so users can't judge whether inviting is worth it."
+            }
+          ]
+        },
+        {
+          "title": "“Give up my invite?”",
+          "screenshot": "img/beli/onboarding-15.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "major",
+              "note": "Leaving the invite screen warns that you'll lose a bonus invite and can't unlock reservations and premium features. This is the first time the user hears that core features need a friend to join."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 5,
+              "severity": "minor",
+              "note": "The rule (a friend must successfully join, not just be invited) only appears in this warning, after the user has tried to move on."
+            }
+          ]
+        },
+        {
+          "title": "Notifications",
+          "screenshot": "img/beli/onboarding-16.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The screen explains what you'll be notified about before asking for permission."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Not now” lets you decline."
+            }
+          ]
+        },
+        {
+          "title": "Sync past reservations",
+          "screenshot": "img/beli/onboarding-17.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Loading past reservations from Resy or OpenTable gives returning diners a quick head start on their list."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Skip” is available."
+            }
+          ]
+        },
+        {
+          "title": "Your first list",
+          "screenshot": "img/beli/onboarding-18.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 7,
+              "severity": "major",
+              "note": "After about 30 screens, the user lands on an empty list and has to rank restaurants before getting personalised recommendations. Someone new to a city has nothing to rank yet."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "A tooltip points to the + button and explains how to rank a restaurant you've been to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ranking",
+      "name": "Adding a ranking",
+      "summary": "Rating a restaurant you've been to, then placing it in your ranked list by comparing it with others.",
+      "steps": [
+        {
+          "title": "Restaurant page",
+          "screenshot": "img/beli/ranking-01.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Friend Score and Average Score show what people you know and all Beli users think, without having to read reviews."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "The + and bookmark icons let you rank or save a spot in one tap."
+            }
+          ]
+        },
+        {
+          "title": "“How was it?”",
+          "screenshot": "img/beli/ranking-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "Three simple choices (I liked it, It was fine, I didn't like it) are easier to answer than a 1–10 score."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 4,
+              "note": "The colours follow a familiar green, yellow and red pattern, and every choice also has a text label."
+            }
+          ]
+        },
+        {
+          "title": "Choose a category",
+          "screenshot": "img/beli/ranking-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Categories like Bars, Bakeries and Coffee & Tea are shown as buttons, so you don't have to remember them."
+            }
+          ]
+        },
+        {
+          "title": "Switching to Bars",
+          "screenshot": "img/beli/ranking-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The chosen category shows at the top of the sheet, with its icon."
+            }
+          ]
+        },
+        {
+          "title": "Adding details",
+          "screenshot": "img/beli/ranking-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Optional details (who you went with, labels, notes, dishes, photos, date) are all in one list, and you can stop at any point."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "Stealth mode lets you hide a visit from your friends' feed."
+            }
+          ]
+        },
+        {
+          "title": "Details filled in",
+          "screenshot": "img/beli/ranking-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Friends you tag appear as chips right in the list, so you can see what you've added."
+            }
+          ]
+        },
+        {
+          "title": "“You ranked your first spot!”",
+          "screenshot": "img/beli/ranking-07.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "The celebration screen explains how scoring works: after 10 spots in a category, each one gets a score out of 10."
+            }
+          ]
+        },
+        {
+          "title": "“Which do you prefer?”",
+          "screenshot": "img/beli/ranking-08.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 7,
+              "severity": "major",
+              "note": "Each new restaurant is ranked by comparing it with ones already on your list, one pair at a time. As the list grows this takes longer, and pairs often make no sense, like the best Indian restaurant against the best Sri Lankan one."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "major",
+              "note": "“Too tough” and “Skip” don't take the restaurant out of the comparison, so the same restaurant can come back in the next round. That becomes frustrating."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "“Too tough” adds one more choice to an already hard decision, which adds to decision fatigue."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "Undo lets you take back a choice you didn't mean."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unlock",
+      "name": "Unlocking a feature",
+      "summary": "Inviting friends to earn credits, then using a credit to unlock a feature like dish search.",
+      "steps": [
+        {
+          "title": "Home feed with invite card",
+          "screenshot": "img/beli/unlock-01.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 1,
+              "severity": "major",
+              "note": "“Unlock features as friends join (4/5)” doesn't explain which features are locked, how many friends are needed, or that sending an invite isn't enough; the friend has to join."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 10,
+              "severity": "minor",
+              "note": "There's no help link on the card that explains how unlocking works."
+            }
+          ]
+        },
+        {
+          "title": "“Sam joined Beli with your invite!”",
+          "screenshot": "img/beli/unlock-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "A clear pop-up tells you when a friend joins and that you've earned a reward."
+            }
+          ]
+        },
+        {
+          "title": "Unlock features: 1 credit",
+          "screenshot": "img/beli/unlock-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The big “01 Credit available” and “Unlock features (0/5)” show where you stand."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "The home card said 4/5 but this page says 0/5, so it's hard to tell how close you are to unlocking everything."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "A “Missing credits?” link helps if a friend joined but no credit appeared."
+            }
+          ]
+        },
+        {
+          "title": "Features you can unlock",
+          "screenshot": "img/beli/unlock-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "Each feature has a one-line description, like “Find the best burger, cacio e pepe, etc.” for dish search."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "major",
+              "note": "Core features like average scores and dish search are locked behind inviting friends. Users with a small circle, or who want to explore on their own first, can't use them."
+            }
+          ]
+        },
+        {
+          "title": "Unlock dish search",
+          "screenshot": "img/beli/unlock-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "An example search (“cacio e pepe”) shows what the feature does before you spend the credit."
+            }
+          ]
+        },
+        {
+          "title": "“You just unlocked dish search”",
+          "screenshot": "img/beli/unlock-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "A green banner confirms the unlock and offers a shortcut to Search."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The counter updates right away (00 credits, 1/5 unlocked)."
+            }
+          ]
+        },
+        {
+          "title": "Next credit",
+          "screenshot": "img/beli/unlock-07.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Unlocked features move to the bottom with a tick, so what's still locked stays at the top."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "Reservation Priority shows “Level up” while everything else shows “Unlock”, without explaining the difference."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

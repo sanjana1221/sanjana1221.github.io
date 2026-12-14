@@ -1,0 +1,439 @@
+{
+  "product": "Spotify",
+  "type": "Music streaming website",
+  "device": "desktop",
+  "howToEdit": "kind is issue or strength. severity is minor, major or critical (issues only). heuristic is 1-10, matching audit.json. The main findings come from Evelina Shirina's Spotify UX Audit (Behance, 2026): her severity 3 is major and 2 is minor. The rest are drafts written from the screens: check and edit them. device: desktop shows the screenshots wide.",
+  "flows": [
+    {
+      "id": "onboarding",
+      "name": "Onboarding",
+      "summary": "Signing up on the web: email, password, profile details and terms, then landing on the home page.",
+      "steps": [
+        {
+          "title": "Preview before signing up",
+          "screenshot": "img/spotify/onboarding-01.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "You can browse popular artists, albums and radio before creating an account."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "The bottom banner says plainly what you get: “Sign up to get unlimited songs and podcasts with occasional ads. No credit card needed.”"
+            }
+          ]
+        },
+        {
+          "title": "Sign up to start listening",
+          "screenshot": "img/spotify/onboarding-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Signing up with Google, Facebook or Apple skips most of the form."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Already have an account? Log in here” is right below for returning users."
+            }
+          ]
+        },
+        {
+          "title": "Email entered",
+          "screenshot": "img/spotify/onboarding-03.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 1,
+              "severity": "minor",
+              "note": "Nothing confirms the email address is valid after you type it; the form gives no response until you press Next. A small tick would help."
+            }
+          ]
+        },
+        {
+          "title": "Create a password: rules not met",
+          "screenshot": "img/spotify/onboarding-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "The password rules are listed under the field and turn red when they aren't met, so you can fix the password before moving on."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "“Step 1 of 3” shows how much of sign-up is left."
+            }
+          ]
+        },
+        {
+          "title": "Create a password: rules met",
+          "screenshot": "img/spotify/onboarding-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Each rule gets a green tick as it's met."
+            }
+          ]
+        },
+        {
+          "title": "Tell us about yourself",
+          "screenshot": "img/spotify/onboarding-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 10,
+              "note": "“Why do we need your date of birth? Learn more” explains a personal question right where it's asked."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "Gender includes “Something else” and “Prefer not to say”."
+            }
+          ]
+        },
+        {
+          "title": "Terms and conditions",
+          "screenshot": "img/spotify/onboarding-07.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "Sharing your data with Spotify's content providers for marketing is off by default; you choose whether to opt in."
+            }
+          ]
+        },
+        {
+          "title": "Home after signing up",
+          "screenshot": "img/spotify/onboarding-08.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 9,
+              "severity": "major",
+              "note": "Signing up through the desktop app kept showing an error; it only worked on the website. If sign-up is meant to happen on the website, the app should say so and explain how to do it."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "The download button (“Install App” at the top) is small and plain, so it isn't obvious that it's an action you can take."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "name": "Searching",
+      "summary": "Searching for an artist and browsing the results.",
+      "steps": [
+        {
+          "title": "Home",
+          "screenshot": "img/spotify/search-01.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Recently played and top mixes are on the home page, so you can pick up where you left off without remembering titles."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 6,
+              "severity": "minor",
+              "note": "The + for creating a playlist sits at the top of Your Library with no label. When the sidebar is collapsed it's even harder to find."
+            }
+          ]
+        },
+        {
+          "title": "Browse all",
+          "screenshot": "img/spotify/search-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Clicking the search box shows big, colourful category tiles to browse before typing anything."
+            }
+          ]
+        },
+        {
+          "title": "Search results",
+          "screenshot": "img/spotify/search-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Results are grouped into a top result, songs, artists and playlists, with filter chips across the top."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "major",
+              "note": "Once you've searched, getting back to where you were isn't simple: in Evelina Shirina's audit the back button was disabled after finding a track. Here there's only a Home button, no back arrow."
+            }
+          ]
+        },
+        {
+          "title": "Profiles, genres and moods",
+          "screenshot": "img/spotify/search-04.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "Scrolling further brings up many profiles with the same name and photo-less mood playlists, which adds noise without helping you choose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "playlist",
+      "name": "Creating a playlist",
+      "summary": "Creating a new playlist from Your Library and adding songs to it.",
+      "steps": [
+        {
+          "title": "Your Library",
+          "screenshot": "img/spotify/playlist-01.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The playlist you're listening to is highlighted in green in Your Library."
+            }
+          ]
+        },
+        {
+          "title": "Create menu",
+          "screenshot": "img/spotify/playlist-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "The + offers “Create a new playlist” or “Create a playlist folder”, each with an icon."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 7,
+              "severity": "minor",
+              "note": "Other ways to create playlists, like Blend (combining your taste with a friend's), aren't in this menu, so useful features stay hidden."
+            }
+          ]
+        },
+        {
+          "title": "New playlist created",
+          "screenshot": "img/spotify/playlist-03.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "minor",
+              "note": "The playlist is created straight away as “My Playlist #3”. You aren't asked to name it or set it up first; you have to find Edit details afterwards."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 6,
+              "severity": "minor",
+              "note": "“Let's find something for your playlist” only offers a search box, so you have to remember song titles. Suggestions from recently played or Liked Songs would help."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "An “Added to Your Library” message confirms it worked."
+            }
+          ]
+        },
+        {
+          "title": "Playlist with songs",
+          "screenshot": "img/spotify/playlist-04.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "Each song shows when it was added, like “2 minutes ago”."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 1,
+              "severity": "minor",
+              "note": "The “Create a mix” button on playlists doesn't explain what it does."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "major",
+              "note": "It isn't clear what “Start Jam” does, and once a Jam starts, the way out is hidden and looks less important than “Invite to Jam”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delete",
+      "name": "Deleting a playlist",
+      "summary": "Removing a playlist from Your Library.",
+      "steps": [
+        {
+          "title": "Right-click menu",
+          "screenshot": "img/spotify/delete-01.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "The menu mixes Delete with similar-sounding options like “Add to profile” and “Exclude from your taste profile”, so it's easy to confuse removing from your profile with deleting."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 7,
+              "note": "Right-clicking a playlist gives quick access to every action, without opening it."
+            }
+          ]
+        },
+        {
+          "title": "“Delete from Your Library?”",
+          "screenshot": "img/spotify/delete-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 5,
+              "note": "A confirmation names the playlist before deleting it."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 4,
+              "severity": "minor",
+              "note": "Delete is the big green button. Green usually means a safe or main action, not a destructive one."
+            }
+          ]
+        },
+        {
+          "title": "Removed",
+          "screenshot": "img/spotify/delete-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "“Removed from Your Library” confirms the deletion."
+            },
+            {
+              "kind": "issue",
+              "heuristic": 3,
+              "severity": "minor",
+              "note": "There's no Undo in the confirmation message, even though Spotify can recover deleted playlists from your account page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cancel",
+      "name": "Cancelling Premium",
+      "summary": "Cancelling a Premium subscription from the account page.",
+      "steps": [
+        {
+          "title": "Account page",
+          "screenshot": "img/spotify/cancel-01.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Your plan, next bill and card are summarised at the top, and Subscription settings are grouped together."
+            }
+          ]
+        },
+        {
+          "title": "Manage your subscription",
+          "screenshot": "img/spotify/cancel-02.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The next bill amount and date are shown beside the plan."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Cancel subscription” is a clear button, not hidden in a menu."
+            }
+          ]
+        },
+        {
+          "title": "“How you listen will change”",
+          "screenshot": "img/spotify/cancel-03.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "Big numbers (ads every 15 minutes, only 6 skips an hour) explain in plain words what you'll lose."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“Cancel Premium” and “Back to account” stay pinned at the bottom while you scroll."
+            }
+          ]
+        },
+        {
+          "title": "“Live with others?”",
+          "screenshot": "img/spotify/cancel-04.jpg",
+          "notes": [
+            {
+              "kind": "issue",
+              "heuristic": 8,
+              "severity": "minor",
+              "note": "Before you can finish cancelling, the page scrolls through cheaper plans (Duo, Family, Student). Useful for some, but it makes cancelling feel longer."
+            }
+          ]
+        },
+        {
+          "title": "“You've cancelled your subscription”",
+          "screenshot": "img/spotify/cancel-05.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 1,
+              "note": "The end date of your subscription is shown straight away."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "The feedback survey is optional, with a Skip button."
+            }
+          ]
+        },
+        {
+          "title": "Feedback filled in",
+          "screenshot": "img/spotify/cancel-06.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 6,
+              "note": "Reasons are listed as options, so you pick one instead of writing from scratch."
+            }
+          ]
+        },
+        {
+          "title": "“Goodbye for now”",
+          "screenshot": "img/spotify/cancel-07.jpg",
+          "notes": [
+            {
+              "kind": "strength",
+              "heuristic": 2,
+              "note": "A friendly goodbye with a farewell playlist matches Spotify's playful tone."
+            },
+            {
+              "kind": "strength",
+              "heuristic": 3,
+              "note": "“It's easy to rejoin Premium anytime” with a clear way back to your account."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
