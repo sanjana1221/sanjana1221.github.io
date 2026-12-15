@@ -256,7 +256,9 @@
       "screenshot": "img/etsy.jpg",
       "screenshotAlt": "Etsy product page for a crochet bag pattern, with the price, Add to cart and Buy it now buttons",
       "screenshotCaption": "Screen via Mobbin",
-      "flows": "flows-etsy.json"
+      "flows": "flows-etsy.json",
+      "logo": "img/logos/etsy.png",
+      "logoFill": true
     },
     {
       "id": 9,
