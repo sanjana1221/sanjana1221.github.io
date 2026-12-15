@@ -46,11 +46,8 @@
               </svg>
               <span class="saved-count" aria-hidden="true"></span>
             </a>
-            <a
-              class="icon-btn round profile-link"
-              href="profile.html"
-              aria-label="Your profile"
-            >
+            <!-- Profile is planned for later: not clickable, shows a "Coming soon" pill on hover or focus -->
+            <span class="icon-btn round soon" tabindex="0" role="img" aria-label="Profile: Coming soon · Not part of this project">
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
                 <circle
                   cx="12"
@@ -68,7 +65,8 @@
                   stroke-linecap="round"
                 />
               </svg>
-            </a>
+            <span class="soon-tip" aria-hidden="true">Coming soon · Not part of this project</span>
+            </span>
           </div>
         </header>
 
@@ -76,10 +74,18 @@
           <p id="status" role="status">Loading the flows…</p>
           <section class="flows" aria-labelledby="flows-title">
             <div class="flows-head">
-              <div>
-                <p class="eyebrow">Flow deep-dive</p>
-                <h2 id="flows-title"></h2>
-                <p class="lede" id="flows-lede"></p>
+              <div class="flows-intro">
+                <!-- Big logo with the name lined up along its bottom edge; filled in by drawFlowsHeader() -->
+                <div class="flows-id">
+                  <div id="flows-logo"></div>
+                  <div>
+                    <p class="eyebrow">Flow deep-dive</p>
+                    <h2 id="flows-title"></h2>
+                    <p class="lede" id="flows-lede"></p>
+                  </div>
+                </div>
+                <!-- What this audit covers, as big numbers -->
+                <dl class="flows-stats" id="flows-stats"></dl>
               </div>
               <figure class="issue-chart">
                 <figcaption>Issues by heuristic</figcaption>
@@ -101,7 +107,6 @@
                   role="group"
                   aria-label="Choose a flow"
                 ></div>
-                <p class="flow-summary" id="flow-summary"></p>
                 <ol id="journey" class="journey"></ol>
               </div>
             </div>

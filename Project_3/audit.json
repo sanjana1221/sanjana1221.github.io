@@ -112,43 +112,43 @@
       "ratings": [
         {
           "score": 4,
-          "note": "Notify and card processing both confirm what happened."
+          "note": "While the map loads, it shows the wrong part of the world (East Asia) with only a small spinner, so it looks as if something went wrong."
+        },
+        {
+          "score": 4,
+          "note": "'Custom celebration' gives no hint of what to write or whether the restaurant can act on it."
         },
         {
           "score": 3,
-          "note": "'Custom celebration' gives no hint of what the restaurant can do."
+          "note": "You cannot proceed without giving consent and adding a card, yet the Reserve Now button looks active the whole time."
+        },
+        {
+          "score": 3,
+          "note": "Email and privacy consent use round radio buttons, which usually mean “pick one”. These are two separate choices, so checkboxes are the standard."
+        },
+        {
+          "score": 1,
+          "note": "Restrictions are only asked for at the end. For someone with an allergy this is a requirement, not a preference, and it should shape which restaurants they see."
         },
         {
           "score": 2,
-          "note": "Reserve Now looks active but is blocked until consent and a card are added."
+          "note": "Pins have no names or ratings, so users must guess and tap each one. Google Maps shows names as you zoom, so this breaks the mental model users bring."
         },
         {
           "score": 3,
-          "note": "Consent uses radio buttons where checkboxes are the standard."
+          "note": "Location is the main search input but is hidden inside the search step, and there is no “use my current location” option among neighbourhoods, saved places and cities."
+        },
+        {
+          "score": 1,
+          "note": "Right after sign-up, where you already chose whether to get emails, a full-screen pop-up asks again before you can see any restaurants."
+        },
+        {
+          "score": 3,
+          "note": "When filters return nothing, there is no suggestion of what to adjust or similar places to try."
         },
         {
           "score": 2,
-          "note": "Allergies are asked last; no password check at sign-up."
-        },
-        {
-          "score": 2,
-          "note": "Map pins have no names, so users guess and tap."
-        },
-        {
-          "score": 3,
-          "note": "Card scanning is quick, but location is hidden inside search."
-        },
-        {
-          "score": 3,
-          "note": "Location-based categories show before a location is set."
-        },
-        {
-          "score": 3,
-          "note": "Wrong code offers Resend and Help; empty filters offer nothing."
-        },
-        {
-          "score": 2,
-          "note": "Notes field has no placeholder; allergy terms not shown in the flow."
+          "note": "Resy's terms leave allergy safety to the restaurant, but the booking flow does not say so where it matters."
         }
       ]
     },

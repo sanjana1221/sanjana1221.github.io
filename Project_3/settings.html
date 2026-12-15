@@ -46,11 +46,8 @@
               </svg>
               <span class="saved-count" aria-hidden="true"></span>
             </a>
-            <a
-              class="icon-btn round profile-link"
-              href="profile.html"
-              aria-label="Your profile"
-            >
+            <!-- Profile is planned for later: not clickable, shows a "Coming soon" pill on hover or focus -->
+            <span class="icon-btn round soon" tabindex="0" role="img" aria-label="Profile: Coming soon · Not part of this project">
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
                 <circle
                   cx="12"
@@ -68,7 +65,8 @@
                   stroke-linecap="round"
                 />
               </svg>
-            </a>
+            <span class="soon-tip" aria-hidden="true">Coming soon · Not part of this project</span>
+            </span>
           </div>
         </header>
 
