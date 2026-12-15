@@ -34,14 +34,30 @@ function drawFlowsHeader() {
   indexFindings(fd);
   const notes = allNotes(fd);
   const issues = notes.filter((n) => n.kind === "issue");
-  d3.select("#flows-title").text(`${fd.product}: every flow, step by step`);
+  d3.select("#flows-title").text(fd.product);
   const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
   const critical = issues.filter((n) => n.severity === "critical").length;
-  d3.select("#flows-lede").text(
-    `${plural(fd.flows.length, "flow")}, ${plural(d3.sum(fd.flows, (f) => f.steps.length), "step")}, ` +
-      `${plural(issues.length, "issue")}${critical ? ` (${critical} critical)` : ""} ` +
-      `and ${plural(notes.length - issues.length, "strength")}.`,
-  );
+  const steps = d3.sum(fd.flows, (f) => f.steps.length);
+
+  // This product's entry in audit.json gives the logo, type, category and scores
+  const product = data.products.find((p) => p.flows && flowSlug(p) === FLOW_SLUG);
+  if (product) {
+    d3.select("#flows-logo").datum(product).call(drawMark, "avatar flows-mark");
+    d3.select("#flows-lede").text(`${product.type} · ${product.category}`);
+  }
+
+  // Big numbers: what material this audit has
+  const stats = [
+    ["Flows", fd.flows.length],
+    ["Screens", steps],
+    ["Issues", issues.length, critical ? `${critical} critical` : ""],
+    ["Strengths", notes.length - issues.length],
+  ];
+  if (product) stats.push(["Average score", d3.format(".1f")(avg(product)), "out of 5"]);
+  const stat = d3.select("#flows-stats").selectAll("div").data(stats).join("div").attr("class", "stat");
+  stat.append("dt").text((d) => d[0]);
+  stat.append("dd").text((d) => d[1]);
+  stat.filter((d) => d[2]).append("dd").attr("class", "stat-note").text((d) => d[2]);
 
   // Stacked bars: issues per heuristic, split by severity
   const levels = ["critical", "major", "minor"];
@@ -242,7 +258,6 @@ function drawJourney() {
     "aria-pressed",
     (f) => f.id === flow.id,
   );
-  d3.select("#flow-summary").text(flow.summary || "");
 
   const ol = d3.select("#journey");
   ol.selectAll("*").remove();
@@ -268,14 +283,9 @@ function drawJourney() {
     .attr("class", "phone-empty")
     .text("Screenshot coming soon");
 
-  // Right: number, title, branch, findings
+  // Right: title, branch, findings (the step number is only read out to screen readers)
   const body = li.append("div").attr("class", "step-body");
   const head = body.append("div").attr("class", "step-head");
-  head
-    .append("span")
-    .attr("class", "step-num")
-    .attr("aria-hidden", "true")
-    .text((s, i) => i + 1);
   head
     .append("h3")
     .text((s, i) => s.title)

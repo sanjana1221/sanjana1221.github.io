@@ -35,16 +35,14 @@ function drawIndex() {
       items: types.map((t) => ({ label: t, kind: "type", value: t })),
     },
     {
-      title: "Heuristics: strongest first",
-      items: data.heuristics
-        .slice(0, 5)
-        .map((h) => ({ label: h.name, kind: "sort", value: "h:" + h.id })),
-    },
-    {
-      title: "More heuristics",
-      items: data.heuristics
-        .slice(5)
-        .map((h) => ({ label: h.name, kind: "sort", value: "h:" + h.id })),
+      // One list of all 10, shown in two columns by the CSS
+      title: "Sort by heuristic (best first)",
+      wide: true,
+      items: data.heuristics.map((h) => ({
+        label: `H${h.id} ${h.name}`,
+        kind: "sort",
+        value: "h:" + h.id,
+      })),
     },
     {
       title: "Sort",
@@ -60,7 +58,7 @@ function drawIndex() {
     .selectAll("div.col")
     .data(cols)
     .join("div")
-    .attr("class", "col");
+    .attr("class", (c) => (c.wide ? "col wide" : "col"));
   col.append("h2").text((c) => c.title);
   col
     .append("ul")

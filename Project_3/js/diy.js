@@ -242,7 +242,6 @@ function renderScreens() {
     // Right: title, heuristic boxes, entries, notes
     const body = li.append("div").attr("class", "step-body");
     const head = body.append("div").attr("class", "step-head");
-    head.append("span").attr("class", "step-num").attr("aria-hidden", "true").text(i + 1);
     head.append("h3").text(`Screen ${i + 1}`);
     if (n > 1)
       head

@@ -45,7 +45,9 @@ const NAV = [
   { id: "diy", label: "Do it yourself", href: "diy.html" },
 ];
 // Sits at the bottom of the sidebar, apart from the main pages
-const NAV_BOTTOM = [{ id: "settings", label: "Settings", href: "settings.html" }];
+// "soon": planned for later, so it isn't a link: it shows a "Coming soon" pill instead
+const NAV_BOTTOM = [{ id: "settings", label: "Settings", soon: true }];
+const SOON_TEXT = "Coming soon · Not part of this project";
 const PAGE = document.body.dataset.page;
 
 function fillNav(container) {
@@ -64,25 +66,36 @@ function fillNav(container) {
 }
 
 function navList(container, items) {
-  const a = container
+  const li = container
     .append("ul")
     .attr("class", "nav-list")
     .selectAll("li")
     .data(items)
-    .join("li")
+    .join("li");
+  // Real pages are links; "soon" items are a plain focusable label with a pill
+  const a = li
+    .filter((d) => !d.soon)
     .append("a")
     .attr("href", (d) => d.href)
     // aria-current tells screen readers (and the CSS) which page you're on
-    .attr("aria-current", (d) =>
-      d.id === PAGE ? "page" : null,
-    );
-  a.append("svg")
-    .attr("viewBox", "0 0 24 24")
-    .attr("width", 20)
-    .attr("height", 20)
-    .attr("aria-hidden", "true")
-    .html((d) => ICONS[d.id]);
-  a.append("span").text((d) => d.label);
+    .attr("aria-current", (d) => (d.id === PAGE ? "page" : null));
+  const soon = li
+    .filter((d) => d.soon)
+    .append("span")
+    .attr("class", "nav-soon soon")
+    .attr("tabindex", 0)
+    .attr("aria-label", (d) => `${d.label}: ${SOON_TEXT}`);
+  for (const item of [a, soon]) {
+    item
+      .append("svg")
+      .attr("viewBox", "0 0 24 24")
+      .attr("width", 20)
+      .attr("height", 20)
+      .attr("aria-hidden", "true")
+      .html((d) => ICONS[d.id]);
+    item.append("span").attr("aria-hidden", (d) => (d.soon ? "true" : null)).text((d) => d.label);
+  }
+  soon.append("span").attr("class", "soon-tip").attr("aria-hidden", "true").text(SOON_TEXT);
 }
 
 function buildNav() {
@@ -183,7 +196,8 @@ const newEvalId = () =>
 
 // LOADING THE DATA (async/await): fetch returns a promise, await pauses until the file arrives
 async function getJSON(url) {
-  const response = await fetch(url);
+  // "no-cache" makes the browser check for a newer copy every time, so data updates show up right away
+  const response = await fetch(url, { cache: "no-cache" });
   if (!response.ok)
     throw new Error("Could not load " + url + " (" + response.status + ")");
   return response.json();
@@ -261,13 +275,32 @@ function drawCards(list) {
       .text("No products match. Clear a filter to see more.");
     return;
   }
+  // Score pill in the top-left corner; the dot uses the same colours as the heatmap.
+  // Normally it shows the average. When the cards are sorted by one heuristic,
+  // it shows that heuristic's score instead, so you can see why the order changed.
+  const k = state.sort.startsWith("h:")
+    ? data.heuristics.findIndex((h) => h.id === +state.sort.slice(2))
+    : -1;
+  const pill = (p) =>
+    k < 0
+      ? { score: avg(p), text: `${d3.format(".1f")(avg(p))} / 5 avg` }
+      : {
+          score: p.ratings[k].score,
+          text: `H${data.heuristics[k].id} score: ${p.ratings[k].score} / 5`,
+        };
   const li = ul.selectAll("li").data(list).join("li").attr("class", "card-li");
   // The whole card links to the product's flows page
   const btn = li
     .append("a")
     .attr("class", "card")
     .attr("href", productHref)
-    .attr("aria-label", (p) => `${p.name}, ${p.type}. View flows`);
+    .attr(
+      "aria-label",
+      (p) =>
+        k < 0
+          ? `${p.name}, ${p.type}, average score ${d3.format(".1f")(avg(p))} out of 5. View flows`
+          : `${p.name}, ${p.type}, ${data.heuristics[k].name} score ${p.ratings[k].score} out of 5. View flows`,
+    );
   const media = btn.append("span").attr("class", "media");
   media
     .filter((p) => p.screenshot)
@@ -281,6 +314,12 @@ function drawCards(list) {
     .append("span")
     .attr("class", "media-empty")
     .text("Screenshot coming soon");
+  // The score pill described above
+  media
+    .append("span")
+    .attr("class", "badge")
+    .style("--c", (p) => COLOR(pill(p).score))
+    .text((p) => pill(p).text);
   // Below the tile: the logo (or first letter), name and type
   const body = btn.append("span").attr("class", "card-body");
   drawMark(body, "avatar");
