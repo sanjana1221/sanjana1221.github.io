@@ -291,6 +291,17 @@ dialog.drawer[open] {
 .index .col {
   flex: 1 1 200px;
 }
+/* The heuristic list: one heading, ten items in two columns */
+.index .col.wide {
+  flex: 2 1 440px;
+}
+.index .col.wide ul {
+  columns: 2;
+  column-gap: 40px;
+}
+.index .col.wide li {
+  break-inside: avoid;
+}
 .index h2 {
   margin: 0 0 10px;
   font-size: 0.8rem;
@@ -709,6 +720,108 @@ dialog::backdrop {
 .flows-head > div {
   flex: 1 1 360px;
 }
+/* Left side of the header: logo and name at the top, the audit's numbers at the bottom.
+   Both sides of the header are stretched to the same height, so the tiles end
+   exactly where the chart ends and the three blocks read as one balanced group. */
+.flows-head:has(.flows-intro) {
+  align-items: stretch;
+}
+/* More room between the header and the flows below it */
+.flows-head + .flows-body {
+  margin-top: 28px;
+}
+.flows-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+.flows-id {
+  display: flex;
+  align-items: flex-end; /* name sits along the bottom edge of the logo */
+  gap: 28px;
+}
+.flows-id .eyebrow {
+  margin-bottom: 6px;
+}
+.flows-id h2 {
+  margin: 0 0 6px;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+.flows-id .lede {
+  font-size: 1rem;
+}
+.flows-mark {
+  width: 160px;
+  height: 160px;
+  border-radius: 38px; /* the shadow follows these rounded corners */
+  font-size: 3rem;
+  box-shadow: 0 8px 24px rgba(17, 17, 19, 0.12);
+}
+.flows-stats {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.stat {
+  flex: 1 1 120px;
+  padding: 18px 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--tile);
+}
+.stat dt {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--mute);
+}
+.stat dd {
+  margin: 4px 0 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.stat .stat-note {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--mute);
+  letter-spacing: 0;
+}
+@media (max-width: 600px) {
+  .flows-id {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .flows-mark {
+    width: 88px;
+    height: 88px;
+    border-radius: 22px;
+  }
+  /* Phones: three tiles on top, two wider ones below, so both rows fill the width */
+  .flows-stats {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+  }
+  .stat {
+    grid-column: span 2;
+    padding: 12px;
+  }
+  .stat:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+  .stat dd {
+    font-size: 1.7rem;
+  }
+  .flows-head .issue-chart {
+    flex-basis: 100%; /* chart box spans the full width like the tiles above it */
+  }
+}
 .eyebrow {
   margin: 0 0 4px;
   font-size: 0.8rem;
@@ -759,11 +872,6 @@ dialog::backdrop {
   background: var(--accent);
   color: #fff;
 }
-.flow-summary {
-  margin: 0;
-  color: var(--mute);
-}
-
 /* Journey: numbered steps joined by a line */
 .journey {
   list-style: none;
@@ -777,6 +885,11 @@ dialog::backdrop {
   gap: 28px;
   padding: 24px 0;
   border-top: 1px solid var(--line);
+}
+/* No divider above the first step: the header above already separates it */
+.journey > .step:first-child {
+  border-top: 0;
+  padding-top: 8px;
 }
 .phone {
   flex: none;
@@ -831,19 +944,6 @@ dialog::backdrop {
   display: flex;
   align-items: center;
   gap: 12px;
-}
-.step-num {
-  flex: none;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background: var(--text);
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  font-size: 0.9rem;
 }
 .step-head h3 {
   margin: 0;
@@ -2766,4 +2866,66 @@ a.card:focus-visible {
 .media-empty {
   color: var(--mute);
   font-size: 0.9rem;
+}
+
+/* ---------- "Coming soon" items (Profile and Settings) ---------- */
+/* Planned for later and not part of this project, so they aren't links:
+   hovering or focusing them shows a black pill saying so */
+.soon {
+  position: relative;
+  cursor: default;
+}
+.soon:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.nav-soon {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  color: var(--mute);
+  font-weight: 600;
+}
+.nav-soon svg {
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.soon-tip {
+  position: absolute;
+  z-index: 10;
+  white-space: nowrap;
+  background: var(--text);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  pointer-events: none;
+  display: none; /* out of the layout until shown */
+}
+.soon:hover .soon-tip,
+.soon:focus .soon-tip {
+  display: block;
+}
+/* Profile (top right): pill drops below the icon, lined up with its right edge */
+.icon-btn.soon .soon-tip {
+  top: calc(100% + 8px);
+  right: 0;
+}
+/* Settings (bottom of the sidebar): pill sits just above it */
+.nav-soon .soon-tip {
+  bottom: calc(100% + 6px);
+  left: 4px;
+  /* wraps to stay inside the sidebar instead of running under the page */
+  white-space: normal;
+  width: max-content;
+  max-width: 184px;
+  border-radius: 12px;
+  line-height: 1.35;
 }
